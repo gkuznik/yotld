@@ -922,5 +922,11 @@
     "windows_share": 93.7,
     "macos_share": 2.35,
     "linux_share": 3.95
+  },
+  {
+    "date": "2026-12",
+    "windows_share": 93.57,
+    "macos_share": 2.25,
+    "linux_share": 4.18
   }
 ]

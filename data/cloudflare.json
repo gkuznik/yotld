@@ -10200,9 +10200,1185 @@
   },
   {
     "date": "2026-11-30T04:00:00Z",
-    "linux_share": 7.842939,
-    "windows_share": 59.341211,
-    "macos_share": 30.967143,
-    "chromeos_share": 1.838025
+    "linux_share": 7.838376,
+    "windows_share": 59.334255,
+    "macos_share": 30.979559,
+    "chromeos_share": 1.837137
+  },
+  {
+    "date": "2026-11-30T05:00:00Z",
+    "linux_share": 9.040026,
+    "windows_share": 59.887268,
+    "macos_share": 29.452295,
+    "chromeos_share": 1.610111
+  },
+  {
+    "date": "2026-11-30T06:00:00Z",
+    "linux_share": 10.574082,
+    "windows_share": 59.770064,
+    "macos_share": 28.212805,
+    "chromeos_share": 1.435467
+  },
+  {
+    "date": "2026-11-30T07:00:00Z",
+    "linux_share": 12.249522,
+    "windows_share": 59.4882,
+    "macos_share": 26.945694,
+    "chromeos_share": 1.310012
+  },
+  {
+    "date": "2026-11-30T08:00:00Z",
+    "linux_share": 13.959479,
+    "windows_share": 59.43303,
+    "macos_share": 25.455499,
+    "chromeos_share": 1.146284
+  },
+  {
+    "date": "2026-11-30T09:00:00Z",
+    "linux_share": 14.867734,
+    "windows_share": 59.500883,
+    "macos_share": 24.57668,
+    "chromeos_share": 1.051592
+  },
+  {
+    "date": "2026-11-30T10:00:00Z",
+    "linux_share": 15.72823,
+    "windows_share": 58.600715,
+    "macos_share": 24.5473,
+    "chromeos_share": 1.113489
+  },
+  {
+    "date": "2026-11-30T11:00:00Z",
+    "linux_share": 13.782832,
+    "windows_share": 59.835463,
+    "macos_share": 25.083205,
+    "chromeos_share": 1.284453
+  },
+  {
+    "date": "2026-11-30T12:00:00Z",
+    "linux_share": 11.490562,
+    "windows_share": 61.117219,
+    "macos_share": 24.751673,
+    "chromeos_share": 2.611628
+  },
+  {
+    "date": "2026-11-30T13:00:00Z",
+    "linux_share": 8.222624,
+    "windows_share": 63.049744,
+    "macos_share": 23.910167,
+    "chromeos_share": 4.790891
+  },
+  {
+    "date": "2026-11-30T14:00:00Z",
+    "linux_share": 6.38752,
+    "windows_share": 63.077308,
+    "macos_share": 25.237208,
+    "chromeos_share": 5.275247
+  },
+  {
+    "date": "2026-11-30T15:00:00Z",
+    "linux_share": 5.739255,
+    "windows_share": 62.191083,
+    "macos_share": 26.779098,
+    "chromeos_share": 5.27123
+  },
+  {
+    "date": "2026-11-30T16:00:00Z",
+    "linux_share": 5.322114,
+    "windows_share": 61.752933,
+    "macos_share": 27.788992,
+    "chromeos_share": 5.119342
+  },
+  {
+    "date": "2026-11-30T17:00:00Z",
+    "linux_share": 5.588998,
+    "windows_share": 60.741341,
+    "macos_share": 28.714302,
+    "chromeos_share": 4.937926
+  },
+  {
+    "date": "2026-11-30T18:00:00Z",
+    "linux_share": 5.689357,
+    "windows_share": 60.169642,
+    "macos_share": 28.842887,
+    "chromeos_share": 5.284599
+  },
+  {
+    "date": "2026-11-30T19:00:00Z",
+    "linux_share": 5.776384,
+    "windows_share": 60.300148,
+    "macos_share": 28.906061,
+    "chromeos_share": 5.004905
+  },
+  {
+    "date": "2026-11-30T20:00:00Z",
+    "linux_share": 5.934634,
+    "windows_share": 61.236494,
+    "macos_share": 28.917069,
+    "chromeos_share": 3.899599
+  },
+  {
+    "date": "2026-11-30T21:00:00Z",
+    "linux_share": 5.983833,
+    "windows_share": 61.857493,
+    "macos_share": 29.233472,
+    "chromeos_share": 2.913599
+  },
+  {
+    "date": "2026-11-30T22:00:00Z",
+    "linux_share": 6.121133,
+    "windows_share": 60.885655,
+    "macos_share": 30.489478,
+    "chromeos_share": 2.488553
+  },
+  {
+    "date": "2026-11-30T23:00:00Z",
+    "linux_share": 6.739549,
+    "windows_share": 59.848506,
+    "macos_share": 31.129746,
+    "chromeos_share": 2.268341
+  },
+  {
+    "date": "2026-12-01T00:00:00Z",
+    "linux_share": 6.942545,
+    "windows_share": 59.296784,
+    "macos_share": 31.567605,
+    "chromeos_share": 2.180321
+  },
+  {
+    "date": "2026-12-01T01:00:00Z",
+    "linux_share": 6.541216,
+    "windows_share": 59.241126,
+    "macos_share": 32.010067,
+    "chromeos_share": 2.196734
+  },
+  {
+    "date": "2026-12-01T02:00:00Z",
+    "linux_share": 6.905768,
+    "windows_share": 58.061333,
+    "macos_share": 32.910245,
+    "chromeos_share": 2.111086
+  },
+  {
+    "date": "2026-12-01T03:00:00Z",
+    "linux_share": 7.044643,
+    "windows_share": 57.729347,
+    "macos_share": 33.253792,
+    "chromeos_share": 1.959279
+  },
+  {
+    "date": "2026-12-01T04:00:00Z",
+    "linux_share": 7.888179,
+    "windows_share": 57.322083,
+    "macos_share": 33.00386,
+    "chromeos_share": 1.771789
+  },
+  {
+    "date": "2026-12-01T05:00:00Z",
+    "linux_share": 9.012335,
+    "windows_share": 58.46644,
+    "macos_share": 30.91441,
+    "chromeos_share": 1.596249
+  },
+  {
+    "date": "2026-12-01T06:00:00Z",
+    "linux_share": 11.27409,
+    "windows_share": 58.379826,
+    "macos_share": 28.955712,
+    "chromeos_share": 1.380316
+  },
+  {
+    "date": "2026-12-01T07:00:00Z",
+    "linux_share": 12.601118,
+    "windows_share": 58.80156,
+    "macos_share": 27.385236,
+    "chromeos_share": 1.20022
+  },
+  {
+    "date": "2026-12-01T08:00:00Z",
+    "linux_share": 13.876244,
+    "windows_share": 59.711717,
+    "macos_share": 25.325895,
+    "chromeos_share": 1.077529
+  },
+  {
+    "date": "2026-12-01T09:00:00Z",
+    "linux_share": 14.768957,
+    "windows_share": 59.881604,
+    "macos_share": 24.380741,
+    "chromeos_share": 0.95764
+  },
+  {
+    "date": "2026-12-01T10:00:00Z",
+    "linux_share": 15.619548,
+    "windows_share": 58.589733,
+    "macos_share": 24.724257,
+    "chromeos_share": 1.04033
+  },
+  {
+    "date": "2026-12-01T11:00:00Z",
+    "linux_share": 14.989174,
+    "windows_share": 58.450121,
+    "macos_share": 25.264382,
+    "chromeos_share": 1.240627
+  },
+  {
+    "date": "2026-12-01T12:00:00Z",
+    "linux_share": 12.264368,
+    "windows_share": 59.795454,
+    "macos_share": 25.019949,
+    "chromeos_share": 2.841516
+  },
+  {
+    "date": "2026-12-01T13:00:00Z",
+    "linux_share": 8.58627,
+    "windows_share": 62.015959,
+    "macos_share": 24.117438,
+    "chromeos_share": 5.214924
+  },
+  {
+    "date": "2026-12-01T14:00:00Z",
+    "linux_share": 7.248153,
+    "windows_share": 62.017367,
+    "macos_share": 24.775144,
+    "chromeos_share": 5.91955
+  },
+  {
+    "date": "2026-12-01T15:00:00Z",
+    "linux_share": 6.36779,
+    "windows_share": 61.763343,
+    "macos_share": 26.056545,
+    "chromeos_share": 5.776377
+  },
+  {
+    "date": "2026-12-01T16:00:00Z",
+    "linux_share": 6.206451,
+    "windows_share": 61.565325,
+    "macos_share": 26.61748,
+    "chromeos_share": 5.583092
+  },
+  {
+    "date": "2026-12-01T17:00:00Z",
+    "linux_share": 6.239954,
+    "windows_share": 60.871955,
+    "macos_share": 27.45144,
+    "chromeos_share": 5.41197
+  },
+  {
+    "date": "2026-12-01T18:00:00Z",
+    "linux_share": 6.341134,
+    "windows_share": 60.181914,
+    "macos_share": 27.805879,
+    "chromeos_share": 5.647449
+  },
+  {
+    "date": "2026-12-01T19:00:00Z",
+    "linux_share": 5.903819,
+    "windows_share": 60.743126,
+    "macos_share": 28.089092,
+    "chromeos_share": 5.24338
+  },
+  {
+    "date": "2026-12-01T20:00:00Z",
+    "linux_share": 6.057637,
+    "windows_share": 61.619359,
+    "macos_share": 28.144026,
+    "chromeos_share": 4.159135
+  },
+  {
+    "date": "2026-12-01T21:00:00Z",
+    "linux_share": 6.077214,
+    "windows_share": 61.901269,
+    "macos_share": 28.999266,
+    "chromeos_share": 3.002581
+  },
+  {
+    "date": "2026-12-01T22:00:00Z",
+    "linux_share": 6.770622,
+    "windows_share": 61.296441,
+    "macos_share": 29.389561,
+    "chromeos_share": 2.520307
+  },
+  {
+    "date": "2026-12-01T23:00:00Z",
+    "linux_share": 7.131978,
+    "windows_share": 60.647329,
+    "macos_share": 29.918691,
+    "chromeos_share": 2.280019
+  },
+  {
+    "date": "2026-12-02T00:00:00Z",
+    "linux_share": 7.203792,
+    "windows_share": 60.575261,
+    "macos_share": 29.902086,
+    "chromeos_share": 2.300307
+  },
+  {
+    "date": "2026-12-02T01:00:00Z",
+    "linux_share": 7.459601,
+    "windows_share": 59.981358,
+    "macos_share": 30.328015,
+    "chromeos_share": 2.214226
+  },
+  {
+    "date": "2026-12-02T02:00:00Z",
+    "linux_share": 7.306385,
+    "windows_share": 60.039524,
+    "macos_share": 30.408394,
+    "chromeos_share": 2.231612
+  },
+  {
+    "date": "2026-12-02T03:00:00Z",
+    "linux_share": 7.330627,
+    "windows_share": 59.863875,
+    "macos_share": 30.742986,
+    "chromeos_share": 2.047863
+  },
+  {
+    "date": "2026-12-02T04:00:00Z",
+    "linux_share": 8.334045,
+    "windows_share": 59.514377,
+    "macos_share": 30.276609,
+    "chromeos_share": 1.86429
+  },
+  {
+    "date": "2026-12-02T05:00:00Z",
+    "linux_share": 9.30052,
+    "windows_share": 59.677716,
+    "macos_share": 29.422528,
+    "chromeos_share": 1.590357
+  },
+  {
+    "date": "2026-12-02T06:00:00Z",
+    "linux_share": 10.875023,
+    "windows_share": 60.226621,
+    "macos_share": 27.494675,
+    "chromeos_share": 1.396422
+  },
+  {
+    "date": "2026-12-02T07:00:00Z",
+    "linux_share": 12.690904,
+    "windows_share": 59.996467,
+    "macos_share": 26.098028,
+    "chromeos_share": 1.206947
+  },
+  {
+    "date": "2026-12-02T08:00:00Z",
+    "linux_share": 14.320177,
+    "windows_share": 60.081418,
+    "macos_share": 24.538297,
+    "chromeos_share": 1.055418
+  },
+  {
+    "date": "2026-12-02T09:00:00Z",
+    "linux_share": 15.720264,
+    "windows_share": 59.425409,
+    "macos_share": 23.847661,
+    "chromeos_share": 0.998639
+  },
+  {
+    "date": "2026-12-02T10:00:00Z",
+    "linux_share": 15.621313,
+    "windows_share": 59.052379,
+    "macos_share": 24.223099,
+    "chromeos_share": 1.095294
+  },
+  {
+    "date": "2026-12-02T11:00:00Z",
+    "linux_share": 14.420736,
+    "windows_share": 59.239867,
+    "macos_share": 25.028012,
+    "chromeos_share": 1.290289
+  },
+  {
+    "date": "2026-12-02T12:00:00Z",
+    "linux_share": 11.805261,
+    "windows_share": 60.606838,
+    "macos_share": 24.623965,
+    "chromeos_share": 2.924403
+  },
+  {
+    "date": "2026-12-02T13:00:00Z",
+    "linux_share": 8.99124,
+    "windows_share": 61.865936,
+    "macos_share": 23.541775,
+    "chromeos_share": 5.565637
+  },
+  {
+    "date": "2026-12-02T14:00:00Z",
+    "linux_share": 6.829483,
+    "windows_share": 61.996602,
+    "macos_share": 24.835346,
+    "chromeos_share": 6.314704
+  },
+  {
+    "date": "2026-12-02T15:00:00Z",
+    "linux_share": 5.952392,
+    "windows_share": 61.700581,
+    "macos_share": 26.24702,
+    "chromeos_share": 6.078313
+  },
+  {
+    "date": "2026-12-02T16:00:00Z",
+    "linux_share": 6.005182,
+    "windows_share": 61.226194,
+    "macos_share": 26.762398,
+    "chromeos_share": 5.986914
+  },
+  {
+    "date": "2026-12-02T17:00:00Z",
+    "linux_share": 6.078432,
+    "windows_share": 60.73356,
+    "macos_share": 27.43074,
+    "chromeos_share": 5.741102
+  },
+  {
+    "date": "2026-12-02T18:00:00Z",
+    "linux_share": 5.762589,
+    "windows_share": 60.498288,
+    "macos_share": 27.797993,
+    "chromeos_share": 5.926209
+  },
+  {
+    "date": "2026-12-02T19:00:00Z",
+    "linux_share": 5.568638,
+    "windows_share": 60.659497,
+    "macos_share": 28.190404,
+    "chromeos_share": 5.568837
+  },
+  {
+    "date": "2026-12-02T20:00:00Z",
+    "linux_share": 5.380382,
+    "windows_share": 62.119823,
+    "macos_share": 28.18897,
+    "chromeos_share": 4.298056
+  },
+  {
+    "date": "2026-12-02T21:00:00Z",
+    "linux_share": 5.717586,
+    "windows_share": 62.916332,
+    "macos_share": 28.274823,
+    "chromeos_share": 3.078277
+  },
+  {
+    "date": "2026-12-02T22:00:00Z",
+    "linux_share": 6.475024,
+    "windows_share": 62.327044,
+    "macos_share": 28.648994,
+    "chromeos_share": 2.534953
+  },
+  {
+    "date": "2026-12-02T23:00:00Z",
+    "linux_share": 6.702818,
+    "windows_share": 61.838773,
+    "macos_share": 29.08999,
+    "chromeos_share": 2.353242
+  },
+  {
+    "date": "2026-12-03T00:00:00Z",
+    "linux_share": 7.074451,
+    "windows_share": 61.415232,
+    "macos_share": 29.16213,
+    "chromeos_share": 2.335663
+  },
+  {
+    "date": "2026-12-03T01:00:00Z",
+    "linux_share": 7.667081,
+    "windows_share": 60.922139,
+    "macos_share": 29.076216,
+    "chromeos_share": 2.321146
+  },
+  {
+    "date": "2026-12-03T02:00:00Z",
+    "linux_share": 7.478589,
+    "windows_share": 60.870346,
+    "macos_share": 29.338296,
+    "chromeos_share": 2.30229
+  },
+  {
+    "date": "2026-12-03T03:00:00Z",
+    "linux_share": 8.478939,
+    "windows_share": 60.243569,
+    "macos_share": 29.099518,
+    "chromeos_share": 2.169132
+  },
+  {
+    "date": "2026-12-03T04:00:00Z",
+    "linux_share": 9.142728,
+    "windows_share": 60.150639,
+    "macos_share": 28.750463,
+    "chromeos_share": 1.946597
+  },
+  {
+    "date": "2026-12-03T05:00:00Z",
+    "linux_share": 9.601037,
+    "windows_share": 60.645274,
+    "macos_share": 28.049963,
+    "chromeos_share": 1.694478
+  },
+  {
+    "date": "2026-12-03T06:00:00Z",
+    "linux_share": 10.88255,
+    "windows_share": 60.997223,
+    "macos_share": 26.695263,
+    "chromeos_share": 1.419167
+  },
+  {
+    "date": "2026-12-03T07:00:00Z",
+    "linux_share": 12.93488,
+    "windows_share": 60.570625,
+    "macos_share": 25.287866,
+    "chromeos_share": 1.203108
+  },
+  {
+    "date": "2026-12-03T08:00:00Z",
+    "linux_share": 15.174518,
+    "windows_share": 59.819803,
+    "macos_share": 23.978287,
+    "chromeos_share": 1.023441
+  },
+  {
+    "date": "2026-12-03T09:00:00Z",
+    "linux_share": 16.802905,
+    "windows_share": 59.198907,
+    "macos_share": 23.030614,
+    "chromeos_share": 0.965434
+  },
+  {
+    "date": "2026-12-03T10:00:00Z",
+    "linux_share": 16.240528,
+    "windows_share": 57.607615,
+    "macos_share": 25.118244,
+    "chromeos_share": 1.025645
+  },
+  {
+    "date": "2026-12-03T11:00:00Z",
+    "linux_share": 16.243128,
+    "windows_share": 58.712744,
+    "macos_share": 23.762733,
+    "chromeos_share": 1.263205
+  },
+  {
+    "date": "2026-12-03T12:00:00Z",
+    "linux_share": 12.522349,
+    "windows_share": 59.432023,
+    "macos_share": 25.028866,
+    "chromeos_share": 2.985372
+  },
+  {
+    "date": "2026-12-03T13:00:00Z",
+    "linux_share": 9.051909,
+    "windows_share": 61.356569,
+    "macos_share": 23.667769,
+    "chromeos_share": 5.898325
+  },
+  {
+    "date": "2026-12-03T14:00:00Z",
+    "linux_share": 6.935665,
+    "windows_share": 61.626122,
+    "macos_share": 24.6426,
+    "chromeos_share": 6.780022
+  },
+  {
+    "date": "2026-12-03T15:00:00Z",
+    "linux_share": 6.770717,
+    "windows_share": 60.839487,
+    "macos_share": 25.826253,
+    "chromeos_share": 6.546083
+  },
+  {
+    "date": "2026-12-03T16:00:00Z",
+    "linux_share": 6.428392,
+    "windows_share": 60.457436,
+    "macos_share": 26.617438,
+    "chromeos_share": 6.483506
+  },
+  {
+    "date": "2026-12-03T17:00:00Z",
+    "linux_share": 6.159954,
+    "windows_share": 60.048355,
+    "macos_share": 27.596114,
+    "chromeos_share": 6.18156
+  },
+  {
+    "date": "2026-12-03T18:00:00Z",
+    "linux_share": 6.287271,
+    "windows_share": 59.721366,
+    "macos_share": 27.69685,
+    "chromeos_share": 6.280546
+  },
+  {
+    "date": "2026-12-03T19:00:00Z",
+    "linux_share": 6.17833,
+    "windows_share": 60.103276,
+    "macos_share": 27.723227,
+    "chromeos_share": 5.982688
+  },
+  {
+    "date": "2026-12-03T20:00:00Z",
+    "linux_share": 6.418069,
+    "windows_share": 61.425971,
+    "macos_share": 27.434638,
+    "chromeos_share": 4.706956
+  },
+  {
+    "date": "2026-12-03T21:00:00Z",
+    "linux_share": 6.185376,
+    "windows_share": 62.384854,
+    "macos_share": 28.019847,
+    "chromeos_share": 3.39639
+  },
+  {
+    "date": "2026-12-03T22:00:00Z",
+    "linux_share": 6.482044,
+    "windows_share": 61.790482,
+    "macos_share": 29.024879,
+    "chromeos_share": 2.689271
+  },
+  {
+    "date": "2026-12-03T23:00:00Z",
+    "linux_share": 7.092069,
+    "windows_share": 61.101125,
+    "macos_share": 29.38584,
+    "chromeos_share": 2.409989
+  },
+  {
+    "date": "2026-12-04T00:00:00Z",
+    "linux_share": 7.239847,
+    "windows_share": 61.418295,
+    "macos_share": 28.877696,
+    "chromeos_share": 2.451798
+  },
+  {
+    "date": "2026-12-04T01:00:00Z",
+    "linux_share": 7.127104,
+    "windows_share": 60.735711,
+    "macos_share": 29.749741,
+    "chromeos_share": 2.378855
+  },
+  {
+    "date": "2026-12-04T02:00:00Z",
+    "linux_share": 7.550312,
+    "windows_share": 60.804246,
+    "macos_share": 29.261761,
+    "chromeos_share": 2.373757
+  },
+  {
+    "date": "2026-12-04T03:00:00Z",
+    "linux_share": 8.317982,
+    "windows_share": 60.178056,
+    "macos_share": 29.26104,
+    "chromeos_share": 2.233314
+  },
+  {
+    "date": "2026-12-04T04:00:00Z",
+    "linux_share": 9.247426,
+    "windows_share": 60.038956,
+    "macos_share": 28.764168,
+    "chromeos_share": 1.94074
+  },
+  {
+    "date": "2026-12-04T05:00:00Z",
+    "linux_share": 10.008291,
+    "windows_share": 60.440787,
+    "macos_share": 27.838212,
+    "chromeos_share": 1.703208
+  },
+  {
+    "date": "2026-12-04T06:00:00Z",
+    "linux_share": 11.906392,
+    "windows_share": 60.326655,
+    "macos_share": 26.361377,
+    "chromeos_share": 1.403068
+  },
+  {
+    "date": "2026-12-04T07:00:00Z",
+    "linux_share": 13.407733,
+    "windows_share": 60.472683,
+    "macos_share": 24.924676,
+    "chromeos_share": 1.187574
+  },
+  {
+    "date": "2026-12-04T08:00:00Z",
+    "linux_share": 14.442178,
+    "windows_share": 60.155098,
+    "macos_share": 24.32195,
+    "chromeos_share": 1.078754
+  },
+  {
+    "date": "2026-12-04T09:00:00Z",
+    "linux_share": 15.512266,
+    "windows_share": 59.824215,
+    "macos_share": 23.687669,
+    "chromeos_share": 0.969608
+  },
+  {
+    "date": "2026-12-04T10:00:00Z",
+    "linux_share": 15.68352,
+    "windows_share": 58.867184,
+    "macos_share": 24.312246,
+    "chromeos_share": 1.128967
+  },
+  {
+    "date": "2026-12-04T11:00:00Z",
+    "linux_share": 15.076546,
+    "windows_share": 58.452279,
+    "macos_share": 25.12851,
+    "chromeos_share": 1.31852
+  },
+  {
+    "date": "2026-12-04T12:00:00Z",
+    "linux_share": 12.220171,
+    "windows_share": 59.546074,
+    "macos_share": 25.097037,
+    "chromeos_share": 3.108464
+  },
+  {
+    "date": "2026-12-04T13:00:00Z",
+    "linux_share": 9.325693,
+    "windows_share": 60.511664,
+    "macos_share": 23.961716,
+    "chromeos_share": 6.177721
+  },
+  {
+    "date": "2026-12-04T14:00:00Z",
+    "linux_share": 7.385797,
+    "windows_share": 60.714386,
+    "macos_share": 24.686261,
+    "chromeos_share": 7.198201
+  },
+  {
+    "date": "2026-12-04T15:00:00Z",
+    "linux_share": 6.378955,
+    "windows_share": 60.808558,
+    "macos_share": 25.837357,
+    "chromeos_share": 6.95798
+  },
+  {
+    "date": "2026-12-04T16:00:00Z",
+    "linux_share": 6.159606,
+    "windows_share": 60.530243,
+    "macos_share": 26.587544,
+    "chromeos_share": 6.708058
+  },
+  {
+    "date": "2026-12-04T17:00:00Z",
+    "linux_share": 6.026008,
+    "windows_share": 60.19239,
+    "macos_share": 27.358293,
+    "chromeos_share": 6.408758
+  },
+  {
+    "date": "2026-12-04T18:00:00Z",
+    "linux_share": 6.098786,
+    "windows_share": 59.617011,
+    "macos_share": 27.730462,
+    "chromeos_share": 6.53883
+  },
+  {
+    "date": "2026-12-04T19:00:00Z",
+    "linux_share": 5.964589,
+    "windows_share": 60.209713,
+    "macos_share": 27.713303,
+    "chromeos_share": 6.099988
+  },
+  {
+    "date": "2026-12-04T20:00:00Z",
+    "linux_share": 6.213464,
+    "windows_share": 61.541791,
+    "macos_share": 27.79026,
+    "chromeos_share": 4.441176
+  },
+  {
+    "date": "2026-12-04T21:00:00Z",
+    "linux_share": 6.202057,
+    "windows_share": 62.434308,
+    "macos_share": 28.29382,
+    "chromeos_share": 3.057713
+  },
+  {
+    "date": "2026-12-04T22:00:00Z",
+    "linux_share": 4.574483,
+    "windows_share": 63.615978,
+    "macos_share": 29.322378,
+    "chromeos_share": 2.473145
+  },
+  {
+    "date": "2026-12-04T23:00:00Z",
+    "linux_share": 6.243828,
+    "windows_share": 62.303118,
+    "macos_share": 29.409727,
+    "chromeos_share": 2.032816
+  },
+  {
+    "date": "2026-12-05T00:00:00Z",
+    "linux_share": 6.51342,
+    "windows_share": 62.076252,
+    "macos_share": 29.425462,
+    "chromeos_share": 1.973527
+  },
+  {
+    "date": "2026-12-05T01:00:00Z",
+    "linux_share": 7.052347,
+    "windows_share": 62.674058,
+    "macos_share": 28.254826,
+    "chromeos_share": 2.009141
+  },
+  {
+    "date": "2026-12-05T02:00:00Z",
+    "linux_share": 7.701656,
+    "windows_share": 62.645507,
+    "macos_share": 27.631492,
+    "chromeos_share": 2.013336
+  },
+  {
+    "date": "2026-12-05T03:00:00Z",
+    "linux_share": 7.615499,
+    "windows_share": 62.60155,
+    "macos_share": 27.844835,
+    "chromeos_share": 1.930346
+  },
+  {
+    "date": "2026-12-05T04:00:00Z",
+    "linux_share": 8.000807,
+    "windows_share": 62.795121,
+    "macos_share": 27.413767,
+    "chromeos_share": 1.781802
+  },
+  {
+    "date": "2026-12-05T05:00:00Z",
+    "linux_share": 9.011889,
+    "windows_share": 62.769762,
+    "macos_share": 26.638764,
+    "chromeos_share": 1.575569
+  },
+  {
+    "date": "2026-12-05T06:00:00Z",
+    "linux_share": 10.075752,
+    "windows_share": 62.442535,
+    "macos_share": 26.035403,
+    "chromeos_share": 1.439542
+  },
+  {
+    "date": "2026-12-05T07:00:00Z",
+    "linux_share": 11.131225,
+    "windows_share": 62.431159,
+    "macos_share": 25.18087,
+    "chromeos_share": 1.25399
+  },
+  {
+    "date": "2026-12-05T08:00:00Z",
+    "linux_share": 12.839689,
+    "windows_share": 61.77577,
+    "macos_share": 24.273337,
+    "chromeos_share": 1.105293
+  },
+  {
+    "date": "2026-12-05T09:00:00Z",
+    "linux_share": 13.59342,
+    "windows_share": 60.947136,
+    "macos_share": 24.402387,
+    "chromeos_share": 1.052458
+  },
+  {
+    "date": "2026-12-05T10:00:00Z",
+    "linux_share": 14.048988,
+    "windows_share": 59.924488,
+    "macos_share": 24.920439,
+    "chromeos_share": 1.098312
+  },
+  {
+    "date": "2026-12-05T11:00:00Z",
+    "linux_share": 14.664556,
+    "windows_share": 58.542197,
+    "macos_share": 25.52372,
+    "chromeos_share": 1.258363
+  },
+  {
+    "date": "2026-12-05T12:00:00Z",
+    "linux_share": 13.023285,
+    "windows_share": 57.503256,
+    "macos_share": 28.018771,
+    "chromeos_share": 1.428503
+  },
+  {
+    "date": "2026-12-05T13:00:00Z",
+    "linux_share": 11.573158,
+    "windows_share": 58.108195,
+    "macos_share": 28.580782,
+    "chromeos_share": 1.711675
+  },
+  {
+    "date": "2026-12-05T14:00:00Z",
+    "linux_share": 9.939404,
+    "windows_share": 58.833569,
+    "macos_share": 29.344802,
+    "chromeos_share": 1.854307
+  },
+  {
+    "date": "2026-12-05T15:00:00Z",
+    "linux_share": 9.290443,
+    "windows_share": 59.37469,
+    "macos_share": 29.471717,
+    "chromeos_share": 1.839953
+  },
+  {
+    "date": "2026-12-05T16:00:00Z",
+    "linux_share": 8.481394,
+    "windows_share": 61.051277,
+    "macos_share": 28.644588,
+    "chromeos_share": 1.7972
+  },
+  {
+    "date": "2026-12-05T17:00:00Z",
+    "linux_share": 8.738646,
+    "windows_share": 60.229757,
+    "macos_share": 29.154356,
+    "chromeos_share": 1.854872
+  },
+  {
+    "date": "2026-12-05T18:00:00Z",
+    "linux_share": 8.721976,
+    "windows_share": 60.882641,
+    "macos_share": 28.53636,
+    "chromeos_share": 1.838208
+  },
+  {
+    "date": "2026-12-05T19:00:00Z",
+    "linux_share": 7.864911,
+    "windows_share": 61.413454,
+    "macos_share": 28.816261,
+    "chromeos_share": 1.890737
+  },
+  {
+    "date": "2026-12-05T20:00:00Z",
+    "linux_share": 7.988753,
+    "windows_share": 61.211763,
+    "macos_share": 28.852353,
+    "chromeos_share": 1.930475
+  },
+  {
+    "date": "2026-12-05T21:00:00Z",
+    "linux_share": 7.955682,
+    "windows_share": 61.273353,
+    "macos_share": 28.851098,
+    "chromeos_share": 1.903137
+  },
+  {
+    "date": "2026-12-05T22:00:00Z",
+    "linux_share": 8.213273,
+    "windows_share": 61.328652,
+    "macos_share": 28.534595,
+    "chromeos_share": 1.910423
+  },
+  {
+    "date": "2026-12-05T23:00:00Z",
+    "linux_share": 8.214332,
+    "windows_share": 61.283743,
+    "macos_share": 28.549686,
+    "chromeos_share": 1.940447
+  },
+  {
+    "date": "2026-12-06T00:00:00Z",
+    "linux_share": 8.175916,
+    "windows_share": 62.692899,
+    "macos_share": 27.229193,
+    "chromeos_share": 1.88883
+  },
+  {
+    "date": "2026-12-06T01:00:00Z",
+    "linux_share": 9.012217,
+    "windows_share": 62.209374,
+    "macos_share": 26.869412,
+    "chromeos_share": 1.894652
+  },
+  {
+    "date": "2026-12-06T02:00:00Z",
+    "linux_share": 8.90643,
+    "windows_share": 62.237964,
+    "macos_share": 26.966063,
+    "chromeos_share": 1.877608
+  },
+  {
+    "date": "2026-12-06T03:00:00Z",
+    "linux_share": 9.506193,
+    "windows_share": 61.960056,
+    "macos_share": 26.739433,
+    "chromeos_share": 1.784764
+  },
+  {
+    "date": "2026-12-06T04:00:00Z",
+    "linux_share": 8.88736,
+    "windows_share": 63.093861,
+    "macos_share": 26.253486,
+    "chromeos_share": 1.754739
+  },
+  {
+    "date": "2026-12-06T05:00:00Z",
+    "linux_share": 9.671897,
+    "windows_share": 63.463831,
+    "macos_share": 25.239435,
+    "chromeos_share": 1.616827
+  },
+  {
+    "date": "2026-12-06T06:00:00Z",
+    "linux_share": 10.741717,
+    "windows_share": 63.072486,
+    "macos_share": 24.695716,
+    "chromeos_share": 1.483015
+  },
+  {
+    "date": "2026-12-06T07:00:00Z",
+    "linux_share": 12.283956,
+    "windows_share": 62.228374,
+    "macos_share": 24.186607,
+    "chromeos_share": 1.294971
+  },
+  {
+    "date": "2026-12-06T08:00:00Z",
+    "linux_share": 14.233579,
+    "windows_share": 61.29477,
+    "macos_share": 23.271144,
+    "chromeos_share": 1.195258
+  },
+  {
+    "date": "2026-12-06T09:00:00Z",
+    "linux_share": 15.737123,
+    "windows_share": 60.329643,
+    "macos_share": 22.85639,
+    "chromeos_share": 1.072193
+  },
+  {
+    "date": "2026-12-06T10:00:00Z",
+    "linux_share": 16.675666,
+    "windows_share": 58.841633,
+    "macos_share": 23.411555,
+    "chromeos_share": 1.061594
+  },
+  {
+    "date": "2026-12-06T11:00:00Z",
+    "linux_share": 18.720586,
+    "windows_share": 56.615389,
+    "macos_share": 23.524809,
+    "chromeos_share": 1.119853
+  },
+  {
+    "date": "2026-12-06T12:00:00Z",
+    "linux_share": 16.778625,
+    "windows_share": 56.107379,
+    "macos_share": 25.729411,
+    "chromeos_share": 1.352871
+  },
+  {
+    "date": "2026-12-06T13:00:00Z",
+    "linux_share": 15.025625,
+    "windows_share": 56.38285,
+    "macos_share": 26.963291,
+    "chromeos_share": 1.58346
+  },
+  {
+    "date": "2026-12-06T14:00:00Z",
+    "linux_share": 13.024585,
+    "windows_share": 56.973514,
+    "macos_share": 28.250223,
+    "chromeos_share": 1.710281
+  },
+  {
+    "date": "2026-12-06T15:00:00Z",
+    "linux_share": 11.979572,
+    "windows_share": 57.561587,
+    "macos_share": 28.580935,
+    "chromeos_share": 1.833468
+  },
+  {
+    "date": "2026-12-06T16:00:00Z",
+    "linux_share": 11.601607,
+    "windows_share": 57.62263,
+    "macos_share": 28.863375,
+    "chromeos_share": 1.870224
+  },
+  {
+    "date": "2026-12-06T17:00:00Z",
+    "linux_share": 11.041071,
+    "windows_share": 57.987029,
+    "macos_share": 29.002411,
+    "chromeos_share": 1.926673
+  },
+  {
+    "date": "2026-12-06T18:00:00Z",
+    "linux_share": 10.324062,
+    "windows_share": 58.559029,
+    "macos_share": 29.106264,
+    "chromeos_share": 1.975682
+  },
+  {
+    "date": "2026-12-06T19:00:00Z",
+    "linux_share": 10.335013,
+    "windows_share": 58.37812,
+    "macos_share": 29.242161,
+    "chromeos_share": 2.015353
+  },
+  {
+    "date": "2026-12-06T20:00:00Z",
+    "linux_share": 10.146423,
+    "windows_share": 58.466905,
+    "macos_share": 29.341944,
+    "chromeos_share": 2.013777
+  },
+  {
+    "date": "2026-12-06T21:00:00Z",
+    "linux_share": 9.432589,
+    "windows_share": 59.161526,
+    "macos_share": 29.296291,
+    "chromeos_share": 2.078145
+  },
+  {
+    "date": "2026-12-06T22:00:00Z",
+    "linux_share": 10.002035,
+    "windows_share": 58.923525,
+    "macos_share": 28.975798,
+    "chromeos_share": 2.069136
+  },
+  {
+    "date": "2026-12-06T23:00:00Z",
+    "linux_share": 10.034518,
+    "windows_share": 59.106942,
+    "macos_share": 28.739985,
+    "chromeos_share": 2.091193
+  },
+  {
+    "date": "2026-12-07T00:00:00Z",
+    "linux_share": 9.9168,
+    "windows_share": 59.479067,
+    "macos_share": 28.47481,
+    "chromeos_share": 2.100654
+  },
+  {
+    "date": "2026-12-07T01:00:00Z",
+    "linux_share": 9.440731,
+    "windows_share": 59.611135,
+    "macos_share": 28.833406,
+    "chromeos_share": 2.086352
+  },
+  {
+    "date": "2026-12-07T02:00:00Z",
+    "linux_share": 9.730087,
+    "windows_share": 59.408092,
+    "macos_share": 28.766595,
+    "chromeos_share": 2.066921
+  },
+  {
+    "date": "2026-12-07T03:00:00Z",
+    "linux_share": 9.746342,
+    "windows_share": 59.146392,
+    "macos_share": 29.07522,
+    "chromeos_share": 2.009223
+  },
+  {
+    "date": "2026-12-07T04:00:00Z",
+    "linux_share": 10.780943,
+    "windows_share": 58.648905,
+    "macos_share": 28.723316,
+    "chromeos_share": 1.827435
   }
 ]
