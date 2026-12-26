@@ -12,15 +12,30 @@ import urllib.error
 
 def fetch_statcounter(existing_data):
     current_date = datetime.datetime.now()
-    year = current_date.year
-    month = current_date.month - 1
-    if month == 0:
-        month = 12
-        year -= 1
-        
-    target_str = f"{year}-{month:02d}"
-    
-    url = f"https://gs.statcounter.com/os-market-share/desktop/worldwide/chart.php?device_hidden=desktop&statType_hidden=os&region_hidden=ww&granularity=monthly&csv=1&fromMonthYear={target_str}&toMonthYear={target_str}"
+    to_year = current_date.year
+    to_month = current_date.month - 1
+    if to_month == 0:
+        to_month = 12
+        to_year -= 1
+    to_str = f"{to_year}-{to_month:02d}"
+
+    # StatCounter returns a bar-chart CSV (without a 'Date' column) when
+    # fromMonthYear == toMonthYear. Always request at least a 2-month range,
+    # starting from the latest existing date to catch up any missed months.
+    prev_year = to_year
+    prev_month = to_month - 1
+    if prev_month == 0:
+        prev_month = 12
+        prev_year -= 1
+    prev_str = f"{prev_year}-{prev_month:02d}"
+
+    from_str = prev_str
+    if existing_data:
+        existing_dates = [d['date'] for d in existing_data if d.get('date')]
+        if existing_dates:
+            from_str = min(max(existing_dates), prev_str)
+
+    url = f"https://gs.statcounter.com/os-market-share/desktop/worldwide/chart.php?device_hidden=desktop&statType_hidden=os&region_hidden=ww&granularity=monthly&csv=1&fromMonthYear={from_str}&toMonthYear={to_str}"
     headers = {'User-Agent': 'Mozilla/5.0'}
     
     req = urllib.request.Request(url, headers=headers)
@@ -150,7 +165,7 @@ def fetch_cloudflare_radar(existing_data):
         print("No CLOUDFLARE_API_TOKEN found, skipping Cloudflare Radar")
         return existing_data
         
-    url = "https://api.cloudflare.com/client/v4/radar/http/timeseries_groups/os?name=main&location=US&dateRange=28d&deviceType=DESKTOP&botClass=LIKELY_HUMAN"
+    url = "https://api.cloudflare.com/client/v4/radar/http/timeseries_groups/os?name=main&location=US&dateRange=28d&aggInterval=1w&deviceType=DESKTOP&botClass=LIKELY_HUMAN"
     headers = {
         'Authorization': f'Bearer {token}',
         'Content-Type': 'application/json'

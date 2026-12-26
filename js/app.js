@@ -97,6 +97,7 @@ function initStatCounterChart(data) {
                 pointRadius: 0,
                 pointHitRadius: 10,
                 fill: true,
+                cubicInterpolationMode: 'monotone',
                 tension: 0.4
             }]
         },
@@ -170,6 +171,7 @@ function initHackerNewsChart(data) {
                 pointRadius: 0,
                 pointHitRadius: 10,
                 fill: true,
+                cubicInterpolationMode: 'monotone',
                 tension: 0.4
             }]
         },
@@ -256,6 +258,7 @@ function initCloudflareChart(data) {
                 pointRadius: 0,
                 pointHitRadius: 10,
                 fill: true,
+                cubicInterpolationMode: 'monotone',
                 tension: 0.4
             }]
         },
@@ -336,6 +339,7 @@ function initSteamChart(data) {
                 pointRadius: 0,
                 pointHitRadius: 10,
                 fill: true,
+                cubicInterpolationMode: 'monotone',
                 tension: 0.4
             }]
         },

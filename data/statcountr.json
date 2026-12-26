@@ -1472,8 +1472,36 @@
   {
     "date": "2026-07",
     "linux_share": 5.62,
-    "windows_share": 53.16,
+    "windows_share": 53.15999999999999,
     "macos_share": 14.89,
     "chromeos_share": 1.1
+  },
+  {
+    "date": "2026-08",
+    "linux_share": 6.65,
+    "windows_share": 47.839999999999996,
+    "macos_share": 20.229999999999997,
+    "chromeos_share": 1.18
+  },
+  {
+    "date": "2026-09",
+    "linux_share": 4.3,
+    "windows_share": 72.42000000000002,
+    "macos_share": 15.87,
+    "chromeos_share": 2.19
+  },
+  {
+    "date": "2026-10",
+    "linux_share": 5.52,
+    "windows_share": 74.77,
+    "macos_share": 15.33,
+    "chromeos_share": 1.97
+  },
+  {
+    "date": "2026-11",
+    "linux_share": 5.95,
+    "windows_share": 73.82000000000002,
+    "macos_share": 15.649999999999999,
+    "chromeos_share": 1.74
   }
 ]
