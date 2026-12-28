@@ -435,23 +435,37 @@
   },
   {
     "date": "2026-11-30T00:00:00Z",
-    "linux_share": 9.439574,
-    "windows_share": 60.409219,
-    "macos_share": 27.402533,
-    "chromeos_share": 2.732025
+    "linux_share": 8.220208,
+    "windows_share": 60.638218,
+    "macos_share": 27.83804,
+    "chromeos_share": 3.286615
   },
   {
     "date": "2026-12-07T00:00:00Z",
-    "linux_share": 13.719488,
-    "windows_share": 57.631012,
-    "macos_share": 25.853275,
-    "chromeos_share": 2.763397
+    "linux_share": 11.892763,
+    "windows_share": 58.264901,
+    "macos_share": 26.435347,
+    "chromeos_share": 3.372608
   },
   {
     "date": "2026-12-14T00:00:00Z",
-    "linux_share": 14.625671,
-    "windows_share": 57.572431,
-    "macos_share": 25.081624,
-    "chromeos_share": 2.687978
+    "linux_share": 12.823737,
+    "windows_share": 58.253272,
+    "macos_share": 25.59862,
+    "chromeos_share": 3.290203
+  },
+  {
+    "date": "2026-12-21T00:00:00Z",
+    "linux_share": 14.565424,
+    "windows_share": 59.203957,
+    "macos_share": 24.649124,
+    "chromeos_share": 1.55257
+  },
+  {
+    "date": "2026-12-28T00:00:00Z",
+    "linux_share": 14.43812,
+    "windows_share": 59.081653,
+    "macos_share": 24.956115,
+    "chromeos_share": 1.513563
   }
 ]
